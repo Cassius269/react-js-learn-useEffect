@@ -26,8 +26,8 @@ function Timer(){
 
     return ( 
     <>
-        <p>{count}</p>
-        <button onClick={handleClick }>Stop timer</button>
+        <p style={{color: 'red'}}>{count}</p>
+        <button onClick={handleClick } style={{color: 'green'}}>Stop timer</button>
     </>
     )
 }
